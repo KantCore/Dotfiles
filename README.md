@@ -10,7 +10,7 @@ Very much a WIP
 **TODO:** <br>
   - Shortterm:
     - Update QT5/6 config
-    - current YAZI coloring is missmatching
+    - Update Yazi syntax
     - complete hyprland modular config structure
   - Longterm:
     - replace and extend widgets using [quickshell](https://github.com/quickshell-mirror/quickshell)
