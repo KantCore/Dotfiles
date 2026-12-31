@@ -1,6 +1,6 @@
 # My .Dotfiles
 
-No longer Up-to date switcher from hyperland to mangowm (Might update if I want to)
+No longer Up-to date! Switched from hyperland to mangowm (Might update if I want to).
 <br>
 **Features:**
 - Theme Swap/Background change with [Matugen](https://github.com/InioX/matugen) using [Rofi](https://github.com/davatorium/rofi) as image select
